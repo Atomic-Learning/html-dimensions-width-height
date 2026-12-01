@@ -37,7 +37,7 @@ If we specify only one dimension (`width` or `height`), the result depends on th
 
 produces:
 
-<img src="resources/base_image.png" alt="Base Image" width="600">
+![Base Image](resources/base_image.png){ width=600 }
 
 and:
 
@@ -47,6 +47,6 @@ and:
 
 produces:
 
-<img src="resources/base_image.png" alt="Base Image" height="75">
+![Base Image](resources/base_image.png){ height=75 }
 
 For elements without intrinsic media dimensions (for example `<iframe>`{.html}), specifying only one attribute does not automatically scale the other dimension proportionally, so providing both values is usually clearer.

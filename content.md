@@ -19,7 +19,7 @@ When both `width` and `height` attributes are specified, the element will be dis
 
 produces:
 
-<img src="resources/base_image.png" alt="Base Image" width="400" height="400">
+![Base Image](resources/base_image.png){ width=400 height=400 }
 
 The values for `width` and `height` are unitless integers, always interpreted as pixels.
 
@@ -42,7 +42,7 @@ produces:
 and:
 
 ```html
-  <img src="resources/base_image.png" alt="Base Image" height="75">
+<img src="resources/base_image.png" alt="Base Image" height="75">
 ```
 
 produces:
